@@ -1,5 +1,7 @@
 # Hackintosh: MSI Z490-A PRO · Core i9-10900F · Radeon RX 580 · OpenCore
 
+[☕ Пригостити автора кавою](https://ko-fi.com/romanbarakov)
+
 🇺🇦 Українська · [🇬🇧 English](README.en.md)
 
 Робоча папка **EFI** для OpenCore на настільному комп'ютері з Comet Lake, відеокартою AMD Polaris,
